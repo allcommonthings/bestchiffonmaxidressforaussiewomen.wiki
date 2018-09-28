@@ -11,7 +11,7 @@ Just because it’s a maxi doesn’t mean you can’t show off some leg—and th
 ![](https://scontent.fyto1-1.fna.fbcdn.net/v/t1.0-9/37726941_841174679406877_4529104672182501376_o.jpg?_nc_cat=100&oh=efa12659ad30c3febf791da9b4dc09e0&oe=5C1A127F)
 
 3. Two Piece
-You’ve probably seen the gorgeous two-piece skirt and top trend that’s insanely popular right now, but have you seen it in chiffon maxi form? This look is simply to die for: a gorgeous, ballgown-style skirt gives you volume for your lower-half while a delicate, matching crop top cinches you in at your narrowest point. Plus, you’ll stand out in a sea of boring black dresses with a chiffon maxi that can’t help but be noticed. After all, why shouldn’t you be the centre of attention?
+You’ve probably seen the gorgeous two-piece skirt and top [trend](https://www.bona.co.za/trend-alert-matching-two-piece-outfits/) that’s insanely popular right now, but have you seen it in chiffon maxi form? This look is simply to die for: a gorgeous, ballgown-style skirt gives you volume for your lower-half while a delicate, matching crop top cinches you in at your narrowest point. Plus, you’ll stand out in a sea of boring black dresses with a chiffon maxi that can’t help but be noticed. After all, why shouldn’t you be the centre of attention?
 
 ![](https://scontent.fyto1-1.fna.fbcdn.net/v/t1.0-9/40769378_879628192228192_1020625229010960384_o.jpg?_nc_cat=100&oh=54ffd17ae4d750ae19e433ea3226016e&oe=5C24D07E  )
 
